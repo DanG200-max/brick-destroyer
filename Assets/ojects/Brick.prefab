@@ -15,7 +15,7 @@ GameObject:
   - component: {fileID: 5490630500282745125}
   m_Layer: 0
   m_Name: Brick
-  m_TagString: Untagged
+  m_TagString: Brick
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -118,3 +118,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: db6c800f86d85f64981d8533b11d026b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  health: 0
