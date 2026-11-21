@@ -18,7 +18,7 @@ public class BrickGenerato : MonoBehaviour
                     Quaternion.identity,
                     transform
                     );
-                newBrick.health=z+1;
+                newBrick.health=z+GameController.level;
             }
         }
     }
