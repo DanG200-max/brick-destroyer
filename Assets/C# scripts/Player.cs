@@ -16,6 +16,7 @@ public class Player : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        if(Input.GetMouseButton(0)){
         var mousePos=Input.mousePosition;        
         mousePos.z=Camera.main.nearClipPlane;
         var worldMousePos=Camera.main.ScreenToWorldPoint(mousePos);
@@ -29,6 +30,6 @@ public class Player : MonoBehaviour
         transform.position=new Vector3(
         clampedX,
         transform.position.y,
-        transform.position.z);
+        transform.position.z);}
        }
 }
